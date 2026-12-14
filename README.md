@@ -14,7 +14,7 @@ It came out of the daily workflow of a small channel that publishes several AI-a
 ## Install
 
 ```bash
-pip install git+https://github.com/emidiosrj-sys/ytqueue
+pip install ytqueue
 ```
 
 You also need `ffmpeg`/`ffprobe` on your PATH for `ytqueue prepare`.
