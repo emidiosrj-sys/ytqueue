@@ -1,0 +1,18 @@
+# secrets
+credentials/
+client_secret*.json
+token.json
+.env
+# your channel data
+queue/
+sent/
+ytqueue.json
+*.log
+# python
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.coverage
+build/
+dist/
+.venv/
